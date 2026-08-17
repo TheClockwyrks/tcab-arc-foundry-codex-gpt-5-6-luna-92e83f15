@@ -1,0 +1,35 @@
+[
+  {
+    "op": "set_tempo",
+    "bpm": 118
+  },
+  {
+    "op": "define_track",
+    "name": "bass",
+    "instrument": "saw"
+  },
+  {
+    "op": "add_note",
+    "track": "bass",
+    "pitch": 36,
+    "t_beats": 0.0,
+    "dur_beats": 1.0,
+    "velocity": 90
+  },
+  {
+    "op": "add_note",
+    "track": "bass",
+    "pitch": 39,
+    "t_beats": 1.0,
+    "dur_beats": 1.0,
+    "velocity": 90
+  },
+  {
+    "op": "add_note",
+    "track": "bass",
+    "pitch": 41,
+    "t_beats": 2.0,
+    "dur_beats": 1.0,
+    "velocity": 90
+  }
+]
